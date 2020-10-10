@@ -1,3 +1,4 @@
+--
 -- Base de datos: `software2`
 --
 CREATE DATABASE IF NOT EXISTS `software2` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
@@ -22,17 +23,6 @@ CREATE TABLE `CasaRural` (
   `estado` varchar(45) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
---
--- Volcado de datos para la tabla `CasaRural`
---
-
-INSERT INTO `CasaRural` (`codigo`, `poblacion`, `noDormitorios`, `noCocinas`, `noBaños`, `noComedores`, `noPlazas`, `descripcion`, `Propietario_cedula`, `estado`) VALUES
-(4, 'sasa', '2', '3', '4', '5', '6', 'fff', '1', 'Activo'),
-(17, 'hh', '6', '6', '6', '6', '6', '2', '1', 'null'),
-(18, 'jjjjj', '8', '9', '9', '9', '9', '9', '1', 'null'),
-(19, '777', '7', '78', '7', '7', '7', '7', '1', 'null'),
-(20, '777', '1', '2', '3', '4', '5', '6', '1', 'null');
-
 -- --------------------------------------------------------
 
 --
@@ -45,16 +35,6 @@ CREATE TABLE `Cocina` (
   `tieneLavadora` varchar(45) DEFAULT NULL,
   `CasaRural_codigo` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
-
---
--- Volcado de datos para la tabla `Cocina`
---
-
-INSERT INTO `Cocina` (`codigo`, `tieneLavajillas`, `tieneLavadora`, `CasaRural_codigo`) VALUES
-(1, '1', '1', 4),
-(2, '1', '1', 4),
-(3, '1', '1', 4),
-(4, '1', '1', 17);
 
 -- --------------------------------------------------------
 
@@ -84,14 +64,6 @@ CREATE TABLE `Dormitorio` (
   `CasaRural_codigo` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
---
--- Volcado de datos para la tabla `Dormitorio`
---
-
-INSERT INTO `Dormitorio` (`codigo`, `noCamasDobles`, `noCamasSencillas`, `precio`, `CasaRural_codigo`) VALUES
-(1, '3', '2', NULL, 4),
-(2, '9', '8', NULL, 4);
-
 -- --------------------------------------------------------
 
 --
@@ -120,13 +92,6 @@ CREATE TABLE `Propietario` (
   `clave` varchar(45) DEFAULT NULL,
   `cuentaCorriente` varchar(45) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
-
---
--- Volcado de datos para la tabla `Propietario`
---
-
-INSERT INTO `Propietario` (`cedula`, `usuario`, `clave`, `cuentaCorriente`) VALUES
-('1', 'German', '12345', '12345678901');
 
 -- --------------------------------------------------------
 
