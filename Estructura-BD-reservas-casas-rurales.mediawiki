@@ -1,6 +1,7 @@
 --
 -- Base de datos: `software2`
 --
+
 CREATE DATABASE IF NOT EXISTS `software2` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
 USE `software2`;
 
